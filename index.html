@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProgressBar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="progressbar" id="progressbar">
+
+        <div class="progressbar_area">
+            <h1 class="progressbar_title">Progress</h1>
+            <div class="progressbar_circle">
+                <div class="progressbar_rotate">
+                    <svg class="progressbar_svg" xmlns="http://www.w3.org/2000/svg" width="250" height="250" viewBox="0 0 124 124" fill="none" transform="rotate(-90)">
+                        <circle class="progressbar_background" cx="60" cy="60" r="33"/>
+
+                        <circle class="progressbar_progres" cx="60" cy="60" r="30" fill="none" 
+                        stroke-width="6"
+                        stroke-linecap="butt" 
+
+                        stroke-dasharray="188.49555921538757"
+                        stroke-dashoffset="188.49555921538757"
+                        />
+                        <!--! https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-linecap stroke-linecap variant-->
+                        <circle cx="60" cy="60" r="28" fill="white"/>
+                    </svg>
+                </div>
+                
+                <!-- transform="rotate(-90, 60, 60)"  -->
+            </div>
+        </div>
+
+        <div class="progressbar_controls">
+            <form class="progressbar_controls_form" action="">
+
+                <div class="progressbar_controls_value">
+                    <input type="number" name="progress_value" id="progress_value" min="0" max="100">
+                    <label for="progress_value">Value</label>
+                </div>
+
+                <div class="progressbar_controls_animate">
+                    <input type="checkbox" name="progress_animate" id="progress_animate">
+                    <label for="progress_animate">Animate</label>
+                </div>
+
+                <div class="progressbar_controls_hidden">
+                    <input type="checkbox" name="progress_hidden" id="progress_hidden">
+                    <label for="progress_hidden">Hide</label>
+                </div>
+                
+            </form>
+        </div>
+    </div>
+
+    <script src="js/index.js"></script>
+    <script src="js/controll.js"></script>
+</body>
+</html>
