@@ -101,6 +101,9 @@ body {
 .progressbar_progres{
     stroke: var(--mainColor);
 }
+.progressbar_svg{
+    transform: rotate(-90deg);
+}
 /*! SVG Animation: A 2019 Article  https://habr.com/ru/articles/450924/ */
 @keyframes progressbar_rotate {
     0% {
