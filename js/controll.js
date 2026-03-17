@@ -2,6 +2,7 @@ class ProgressBar {
     constructor(progressbar) {
         this.root = progressbar;
         this.progress = this.root.querySelector('.progressbar_progres');
+        this.progressBar = this.root.querySelector('.progressbar_svg');
         //this.fullsvg = this.root.querySelector('.progressbar_rotate'); // for test
         this.radius = 30;
         this.circleLength = 2 * Math.PI * this.radius;
@@ -42,10 +43,10 @@ class ProgressBar {
 
     setHidden(checked) {
         if (checked==true) {
-            this.root.classList.add('progressbar_hidden');
+            this.progressBar.classList.add('progressbar_hidden');
             console.log('hidden');
         } else {
-            this.root.classList.remove('progressbar_hidden');
+            this.progressBar.classList.remove('progressbar_hidden');
         }
         console.log(checked);
     }
