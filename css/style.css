@@ -103,6 +103,9 @@ body {
 }
 .progressbar_svg{
     transform: rotate(-90deg);
+    -webkit-transform: rotate(-90deg);
+    display: inline-block;
+    transform-origin: center;
 }
 /*! SVG Animation: A 2019 Article  https://habr.com/ru/articles/450924/ */
 @keyframes progressbar_rotate {
